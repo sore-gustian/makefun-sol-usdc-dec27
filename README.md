@@ -20,3 +20,5 @@ baseline in 8 of 11 rolling 72-hour slices, and on a mirrored uptrend
 replay it returned about +819 USDC, ahead of buy-and-hold there too.
 Deterministic and offline; `node main.ts` speaks bars-replay/v1 through
 the vendored SDK in `vendor/`.
+
+Entered in the [make.fun bounty](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc).
